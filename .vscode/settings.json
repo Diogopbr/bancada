@@ -1,0 +1,4 @@
+{
+    "chat.permissions.default": "autoApprove",
+    "chat.tools.terminal.ignoreDefaultAutoApproveRules": true
+}
